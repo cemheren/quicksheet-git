@@ -1,0 +1,10 @@
+{
+  "name": "quicksheet-git",
+  "version": "1.0.0",
+  "description": "Git repository status for QuickSheet — branch, modified files, recent commits, ahead/behind tracking",
+  "author": "cemheren",
+  "prefix": "git:",
+  "protocol": "jsonl-stdio",
+  "runtime": "dotnet",
+  "repository": "https://github.com/cemheren/quicksheet-git"
+}
